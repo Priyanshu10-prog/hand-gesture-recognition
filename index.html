@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <title>Sign Language Detection</title>
+</head>
+<body>
+    <h1>Sign Language Detector</h1>
+    
+    <div class="controls">
+        <h3>Step 1: Upload a Photo of a Hand</h3>
+        
+        <input type="file" id="imageUpload" accept="image/*">
+    </div>
+
+    <h2 id="resultText">Prediction: Waiting...</h2> <!-- Prediction result display -->
+
+    <div id="display_area">
+        
+        <img id="uploadedImage" src="" /> <!-- Uploaded hand image -->
+        
+        <canvas id="output_canvas"></canvas> <!-- Canvas for drawing hand landmarks -->
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

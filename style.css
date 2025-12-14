@@ -1,0 +1,50 @@
+/* style.css */
+
+/* Dark Mode Background & Global Font settings */
+body { 
+    background: #121212; 
+    color: white; 
+    font-family: sans-serif; 
+    text-align: center; 
+}
+
+/* The container for the image result */
+/* 'relative' positioning helps us stack the canvas on top if needed later */
+#display_area { 
+    position: relative; 
+    display: inline-block; 
+    margin-top: 20px; 
+}
+
+/* The drawing board */
+/* max-width: 100% ensures it shrinks on mobile phones */
+canvas { 
+    border: 2px solid cyan; 
+    max-width: 100%; 
+}
+
+/* HIDE the raw image. */
+/* We don't want to see the original photo, only the drawn-over canvas. */
+img { 
+    display: none; 
+} 
+
+/* Styling for the gray box containing the buttons */
+.controls { 
+    margin: 20px; 
+    padding: 20px; 
+    background: #1e1e1e; 
+    border-radius: 10px; 
+}
+
+/* Generic styling for all buttons and inputs */
+button, input { 
+    padding: 10px; 
+    margin: 10px; 
+}
+
+/* The Main Title Style */
+h1 { 
+    color: cyan; 
+    font-size: 40px;
+}
